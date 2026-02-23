@@ -1,0 +1,5 @@
+{
+  "name": "Vintage Jewel Identifier",
+  "description": "Identify vintage costume jewelry from photos, including manufacturer, year, designer, and market value.",
+  "requestFramePermissions": ["camera"]
+}
